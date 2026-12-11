@@ -8,7 +8,7 @@ ThisBuild / scalaVersion := scalaV
 Global / lintUnusedKeysOnLoad := false
 
 lazy val jenaV = "6.3.0"
-lazy val jellyV = "4.0.2"
+lazy val jellyV = "4.1.0"
 lazy val graalvmV = "25.6.5.1"
 
 addCommandAlias("fixAll", "scalafixAll; scalafmtAll")
