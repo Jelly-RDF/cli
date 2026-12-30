@@ -26,7 +26,7 @@ final class LangNTriplesGeneralized(
     }
 
   override protected def parseOneStatement: Triple =
-    if (parsePossibleVersion) return null
+    if (parsePossibleKeywordDirective) return null
     val triple = parseTripleGeneralized
     val x = nextToken
     if (x.getType ne TokenType.DOT) exception(x, "Triple not terminated by DOT: %s", x)
