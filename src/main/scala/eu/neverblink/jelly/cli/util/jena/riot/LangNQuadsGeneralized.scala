@@ -30,7 +30,7 @@ final class LangNQuadsGeneralized(
     }
 
   override protected def parseOneStatement: Quad =
-    if (parsePossibleVersion) return null
+    if (parsePossibleKeywordDirective) return null
     val sToken = nextToken
     val s = parseNode("subject", sToken)
     val p = parseNode("predicate", nextToken)
